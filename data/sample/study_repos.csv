@@ -1,0 +1,12 @@
+repository,human_authors_found,logs_saved,decision
+facebook/time,8,23,kept
+christofmuc/KnobKraft-orm,3,24,kept
+obsidian-typings/obsidian-typings,1,0,skip: only 1 human authors
+beancount/beancount,6,23,kept
+DialmasterOrg/Youtarr,9,66,kept
+home-assistant/android,14,55,kept
+IntersectMBO/cardano-node,10,139,kept
+vapor/vapor,7,105,kept
+bensheldon/good_job,23,42,kept
+WebKit/Speedometer,4,13,kept
+apache/brpc,18,84,kept

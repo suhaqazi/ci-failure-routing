@@ -1,0 +1,10 @@
+# large or re-creatable
+*.parquet
+clones/
+remote/
+# never commit tokens or local settings
+.env
+*.token
+# system files
+.DS_Store
+__pycache__/
