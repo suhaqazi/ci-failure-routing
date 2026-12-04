@@ -84,3 +84,12 @@ python3 ../../scripts/route_demo.py          # the demo, runs from the sample da
 (Run `label_failures.py` in a copy of `data/sample/`: it rewrites `manual_check_sample.csv`, which holds our hand labels.)
 
 To rerun everything from scratch: download `runs.parquet` from GHARuns, set `GITHUB_TOKENS` (public read-only), then run `collect_logs.py --mode sample`, `label_failures.py`, `build_episodes.py runs.parquet` and `rank_fixers.py` in one folder. `runs.parquet` and the git clones are not included (too large); each script's header explains its inputs and outputs.
+
+---
+
+## Changes after Deliverable 3
+
+Deliverable 3 (submitted Nov 29) is saved as the tag `deliverable-3`. Work after it:
+
+- `scripts/check_labels.py`: added `--sample N` so the second labeller can label a fixed random subset of the 196 jobs; the report now measures agreement (Cohen's kappa) on the jobs both of us labelled, and rule precision on all labelled jobs.
+- `data/sample/manual_check_sample.csv`: manual labels (Suha: random 50; Ekemini: all 196).

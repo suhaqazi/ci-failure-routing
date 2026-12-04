@@ -3,8 +3,8 @@ check_labels.py - the one manual check: label failed jobs by hand, then measure
                   how accurate our automatic failure-type rules are.
 
 LABEL (each person separately; the tool's guess is HIDDEN so it cannot bias you)
-  python3 check_labels.py --who suha
-  python3 check_labels.py --who ekemini
+  python3 check_labels.py --who ekemini              all 196 jobs
+  python3 check_labels.py --who suha --sample 50     a fixed random 50 of them (for agreement)
   For each job it shows the failed step and the error part of the log, then you type:
     1 test   2 build   3 lint   4 dependency   5 infrastructure   0 unclear
     o open the FULL log on GitHub in your browser (when the short log is not enough)
@@ -12,14 +12,16 @@ LABEL (each person separately; the tool's guess is HIDDEN so it cannot bias you)
 
 REPORT (after both have labelled)
   python3 check_labels.py --report
-  - Cohen's kappa between the two people (are the labels objective?)
-  - the tool's precision and recall per type, against the labels you both agreed on
+  - Cohen's kappa between the two people, on the jobs both labelled (are the labels objective?)
+  - the tool's precision and recall per type, against the human label of every labelled job
+    (where both labelled: only jobs you agreed on; where one labelled: that person's label)
   - the jobs you disagreed on, to discuss
 
 Input: manual_check_sample.csv (made by label_failures.py) and the logs/ folder.
 """
 import argparse
 import collections
+import random
 import csv
 import gzip
 import os
@@ -33,6 +35,7 @@ SHOW_LINES = 40
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--who", choices=["suha", "ekemini"])
+ap.add_argument("--sample", type=int, default=0, help="label only a fixed random N of the jobs")
 ap.add_argument("--report", action="store_true")
 A = ap.parse_args()
 
@@ -89,8 +92,11 @@ def coarse(label):
 
 if A.who:
     col = f"label_{A.who}"
-    todo = [r for r in rows if not r[col]]
-    print(f"{len(rows) - len(todo)} of {len(rows)} already labelled by {A.who}. {len(todo)} to go.\n")
+    pool = rows
+    if A.sample:
+        pool = [rows[i] for i in sorted(random.Random(7).sample(range(len(rows)), min(A.sample, len(rows))))]
+    todo = [r for r in pool if not r[col]]
+    print(f"{len(pool) - len(todo)} of {len(pool)} already labelled by {A.who}. {len(todo)} to go.\n")
     for k, r in enumerate(todo, 1):
         print("=" * 90)
         print(f"[{k}/{len(todo)}]  {r['repository']}   job: {r['job_name']}")
@@ -123,37 +129,49 @@ if A.who:
 
 if A.report:
     both = [r for r in rows if r["label_suha"] and r["label_ekemini"]]
-    if not both:
-        raise SystemExit("No job has been labelled by both people yet.")
-    a = [coarse(r["label_suha"]) for r in both]
-    b = [coarse(r["label_ekemini"]) for r in both]
-    n = len(both)
-    po = sum(x == y for x, y in zip(a, b)) / n
-    ca, cb = collections.Counter(a), collections.Counter(b)
-    pe = sum(ca[c] * cb[c] for c in set(a) | set(b)) / (n * n)
-    kappa = (po - pe) / (1 - pe) if pe < 1 else 1.0
-    unclear = sum(1 for r in both if "unclear" in (r["label_suha"], r["label_ekemini"]))
-    print(f"Jobs labelled by both: {n}   (still unlabelled by someone: {len(rows) - n})")
-    print(f"Marked unclear by at least one person: {unclear} ({unclear / n:.0%})")
-    print(f"Agreement between Suha and Ekemini: {po:.1%}   Cohen's kappa: {kappa:.2f}\n")
+    any_ = [r for r in rows if r["label_suha"] or r["label_ekemini"]]
+    if not any_:
+        raise SystemExit("No job has been labelled yet.")
+    print(f"Labelled by Ekemini: {sum(1 for r in rows if r['label_ekemini'])}   "
+          f"by Suha: {sum(1 for r in rows if r['label_suha'])}   by both: {len(both)}   of {len(rows)}\n")
 
-    agreed = [(coarse(r["tool_label"]), x) for r, x, y in zip(both, a, b) if x == y and x != "unclear"]
-    print(f"Tool vs. agreed human label ({len(agreed)} jobs where both people agreed):")
+    if both:
+        a = [coarse(r["label_suha"]) for r in both]
+        b = [coarse(r["label_ekemini"]) for r in both]
+        n = len(both)
+        po = sum(x == y for x, y in zip(a, b)) / n
+        ca, cb = collections.Counter(a), collections.Counter(b)
+        pe = sum(ca[c] * cb[c] for c in set(a) | set(b)) / (n * n)
+        kappa = (po - pe) / (1 - pe) if pe < 1 else 1.0
+        print(f"Agreement on the {n} jobs both labelled: {po:.1%}   Cohen's kappa: {kappa:.2f}")
+        dis = [r for r, x, y in zip(both, a, b) if x != y]
+        if dis:
+            print(f"{len(dis)} jobs to discuss (you disagreed; left out of the tool check until you agree):")
+            for r in dis[:30]:
+                print(f"  job {r['job_id']}  {r['repository']}: Suha={r['label_suha']}  Ekemini={r['label_ekemini']}")
+        print()
+
+    # one human label per job: agreed label if both labelled, else whoever labelled it
+    human = []
+    for r in any_:
+        s_, e_ = r["label_suha"], r["label_ekemini"]
+        if s_ and e_ and coarse(s_) != coarse(e_):
+            continue
+        h = coarse(e_ or s_)
+        if h != "unclear":
+            human.append((coarse(r["tool_label"]), h))
+    unclear = sum(1 for r in any_ if "unclear" in (r["label_suha"], r["label_ekemini"]))
+    print(f"Marked unclear: {unclear} ({unclear / len(any_):.0%} of labelled jobs)")
+    print(f"Tool vs. human label ({len(human)} jobs):")
     print(f"  {'type':16s}{'precision':>11s}{'recall':>9s}   (precision = when the tool says X, how often it is X)")
-    for c in sorted({h for _, h in agreed} | {t for t, _ in agreed}):
-        tp = sum(t == c and h == c for t, h in agreed)
-        said = sum(t == c for t, _ in agreed)
-        real = sum(h == c for _, h in agreed)
+    for c in sorted({h for _, h in human} | {t for t, _ in human}):
+        tp = sum(t == c and h == c for t, h in human)
+        said = sum(t == c for t, _ in human)
+        real = sum(h == c for _, h in human)
         prec = f"{tp / said:.0%}" if said else "-"
         rec = f"{tp / real:.0%}" if real else "-"
         print(f"  {c:16s}{prec:>11s}{rec:>9s}")
-    code = [(t, h) for t, h in agreed if t == "code"]
+    code = [(t, h) for t, h in human if t == "code"]
     if code:
         p = sum(h == "code" for _, h in code) / len(code)
         print(f"\n  Code precision {p:.0%}  ->  {'ACCEPTED (>= 85%)' if p >= 0.85 else 'rules need fixing (< 85%)'}")
-
-    dis = [r for r, x, y in zip(both, a, b) if x != y]
-    if dis:
-        print(f"\n{len(dis)} jobs to discuss (you disagreed):")
-        for r in dis[:30]:
-            print(f"  job {r['job_id']}  {r['repository']}: Suha={r['label_suha']}  Ekemini={r['label_ekemini']}")
