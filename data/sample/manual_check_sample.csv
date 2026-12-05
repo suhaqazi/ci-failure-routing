@@ -129,44 +129,44 @@ facebook/time,105632412511,test,Run coverage,logs/105632412511.txt.gz,code,,code
 apache/brpc,105849441691,clang-unittest-bazel-with-babylon-and-new-pb,Run bazel test --test_output=errors \,logs/105849441691.txt.gz,code,,code:test
 home-assistant/android,101868599498,lockfiles,Check for missing lockfiles update,logs/101868599498.txt.gz,code,,code:test
 apache/brpc,102096521439,clang-unittest-bazel-with-babylon-and-new-pb,Run bazel test --test_output=errors \,logs/102096521439.txt.gz,code,,infrastructure
-home-assistant/android,99877568159,lockfiles,Check for missing lockfiles update,logs/99877568159.txt.gz,code,,
-christofmuc/KnobKraft-orm,103723283537,build-macos,Build the MacOS DMG,logs/103723283537.txt.gz,code,,
-earthians/marley,100122294742,Check Commit Titles,Check commit titles,logs/100122294742.txt.gz,code,,
-home-assistant/android,101668520478,ktlint,Validate ktlint,logs/101668520478.txt.gz,code,,
-WebKit/Speedometer,100197996656,Linters,Check if anything changed,logs/100197996656.txt.gz,code,,
-earthians/marley,106324403270,Check Commit Titles,Check commit titles,logs/106324403270.txt.gz,code,,
-WebKit/Speedometer,100197996388,Build,Build Workloads,logs/100197996388.txt.gz,code,,
-apache/brpc,101698765227,clang-unittest,run tests,logs/101698765227.txt.gz,code,,
-facebook/time,102579655098,test,Run coverage,logs/102579655098.txt.gz,code,,
-apache/brpc,101792164422,clang-unittest-with-bazel,Run # Keep test targets parallel; streamed output forces local serial execution.,logs/101792164422.txt.gz,code,,
-DialmasterOrg/Youtarr,101245905207,Security Audit,Audit root runtime dependencies,logs/101245905207.txt.gz,code,,
-bensheldon/good_job,106505889764,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889764.txt.gz,code,,
-home-assistant/android,103568442482,Screenshot Tests,Validate Screenshot Previews - app,logs/103568442482.txt.gz,code,,
-home-assistant/android,99834841443,Build Emulator.wtf APKs,Build x86 APKs,logs/99834841443.txt.gz,code,,
-DialmasterOrg/Youtarr,101326948587,All Checks,Check all results,logs/101326948587.txt.gz,code,,
-beancount/beancount,102137979572,rust-lints,Cargo fmt,logs/102137979572.txt.gz,code,,
-apache/brpc,106255756801,compile-with-make-protobuf (gcc-protobuf-21.12),Build,logs/106255756801.txt.gz,code,,
-bensheldon/good_job,106464065257,Lint,Run linter,logs/106464065257.txt.gz,code,,
-beancount/beancount,102140442834,rust-lints,Cargo clippy,logs/102140442834.txt.gz,code,,
-apache/brpc,106255756733,clang-unittest,compile tests,logs/106255756733.txt.gz,code,,
-christofmuc/KnobKraft-orm,100857589618,build-ubuntu-24,CMake build,logs/100857589618.txt.gz,code,,
-DialmasterOrg/Youtarr,102486339009,All Checks,Check all results,logs/102486339009.txt.gz,code,,
-apache/brpc,103745823402,compile-with-bazel,Run bazel build --verbose_failures -- //:brpc -//example/...,logs/103745823402.txt.gz,code,,
-DialmasterOrg/Youtarr,103629462912,Security Audit,Audit root runtime dependencies,logs/103629462912.txt.gz,code,,
-earthians/marley,105596087387,linters,Run Semgrep rules,logs/105596087387.txt.gz,code,,
-bensheldon/good_job,102100159713,Test - rails_7.1 - Ruby 3.2 - PG 18 - Async default,Run Unit tests,logs/102100159713.txt.gz,code,,
-bensheldon/good_job,106505889612,Test - rails_7.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889612.txt.gz,code,,
-DialmasterOrg/Youtarr,105995383804,Documentation Site,Check documentation source,logs/105995383804.txt.gz,code,,
-bensheldon/good_job,106515803124,Test - rails_7.2 - Ruby jruby-10.0 - PG 18,Run Unit tests,logs/106515803124.txt.gz,code,,
-DialmasterOrg/Youtarr,102253950829,Security Audit,Audit root runtime dependencies,logs/102253950829.txt.gz,code,,
-WebKit/Speedometer,100195217772,Build,Build Workloads,logs/100195217772.txt.gz,code,,
-DialmasterOrg/Youtarr,105998173348,Documentation Site,Check documentation source,logs/105998173348.txt.gz,code,,
-DialmasterOrg/Youtarr,105993986264,Documentation Site,Check documentation source,logs/105993986264.txt.gz,code,,
-christofmuc/KnobKraft-orm,104185621864,build-ubuntu-22,CMake build,logs/104185621864.txt.gz,code,,
-bensheldon/good_job,102100159566,Test - async_compatibility - Ruby 3.2 - PG 18 - Async minimum,Run Unit tests,logs/102100159566.txt.gz,code,,
-facebook/time,105599077759,test,Run coverage,logs/105599077759.txt.gz,code,,
-bensheldon/good_job,106505889942,Test - rails_7.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889942.txt.gz,code,,
-bensheldon/good_job,106505889771,Test - rails_6.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889771.txt.gz,code,,
+home-assistant/android,99877568159,lockfiles,Check for missing lockfiles update,logs/99877568159.txt.gz,code,,dependency
+christofmuc/KnobKraft-orm,103723283537,build-macos,Build the MacOS DMG,logs/103723283537.txt.gz,code,,infrastructure
+earthians/marley,100122294742,Check Commit Titles,Check commit titles,logs/100122294742.txt.gz,code,,infrastructure
+home-assistant/android,101668520478,ktlint,Validate ktlint,logs/101668520478.txt.gz,code,,code:lint
+WebKit/Speedometer,100197996656,Linters,Check if anything changed,logs/100197996656.txt.gz,code,,code:lint
+earthians/marley,106324403270,Check Commit Titles,Check commit titles,logs/106324403270.txt.gz,code,,code:lint
+WebKit/Speedometer,100197996388,Build,Build Workloads,logs/100197996388.txt.gz,code,,code:lint
+apache/brpc,101698765227,clang-unittest,run tests,logs/101698765227.txt.gz,code,,dependency
+facebook/time,102579655098,test,Run coverage,logs/102579655098.txt.gz,code,,dependency
+apache/brpc,101792164422,clang-unittest-with-bazel,Run # Keep test targets parallel; streamed output forces local serial execution.,logs/101792164422.txt.gz,code,,code:test
+DialmasterOrg/Youtarr,101245905207,Security Audit,Audit root runtime dependencies,logs/101245905207.txt.gz,code,,code:test
+bensheldon/good_job,106505889764,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889764.txt.gz,code,,dependency
+home-assistant/android,103568442482,Screenshot Tests,Validate Screenshot Previews - app,logs/103568442482.txt.gz,code,,code:test
+home-assistant/android,99834841443,Build Emulator.wtf APKs,Build x86 APKs,logs/99834841443.txt.gz,code,,infrastructure
+DialmasterOrg/Youtarr,101326948587,All Checks,Check all results,logs/101326948587.txt.gz,code,,unclear
+beancount/beancount,102137979572,rust-lints,Cargo fmt,logs/102137979572.txt.gz,code,,code:lint
+apache/brpc,106255756801,compile-with-make-protobuf (gcc-protobuf-21.12),Build,logs/106255756801.txt.gz,code,,code:build
+bensheldon/good_job,106464065257,Lint,Run linter,logs/106464065257.txt.gz,code,,code:lint
+beancount/beancount,102140442834,rust-lints,Cargo clippy,logs/102140442834.txt.gz,code,,code:lint
+apache/brpc,106255756733,clang-unittest,compile tests,logs/106255756733.txt.gz,code,,code:build
+christofmuc/KnobKraft-orm,100857589618,build-ubuntu-24,CMake build,logs/100857589618.txt.gz,code,,code:build
+DialmasterOrg/Youtarr,102486339009,All Checks,Check all results,logs/102486339009.txt.gz,code,,unclear
+apache/brpc,103745823402,compile-with-bazel,Run bazel build --verbose_failures -- //:brpc -//example/...,logs/103745823402.txt.gz,code,,code:build
+DialmasterOrg/Youtarr,103629462912,Security Audit,Audit root runtime dependencies,logs/103629462912.txt.gz,code,,dependency
+earthians/marley,105596087387,linters,Run Semgrep rules,logs/105596087387.txt.gz,code,,code:lint
+bensheldon/good_job,102100159713,Test - rails_7.1 - Ruby 3.2 - PG 18 - Async default,Run Unit tests,logs/102100159713.txt.gz,code,,code:test
+bensheldon/good_job,106505889612,Test - rails_7.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889612.txt.gz,code,,code:test
+DialmasterOrg/Youtarr,105995383804,Documentation Site,Check documentation source,logs/105995383804.txt.gz,code,,code:build
+bensheldon/good_job,106515803124,Test - rails_7.2 - Ruby jruby-10.0 - PG 18,Run Unit tests,logs/106515803124.txt.gz,code,,dependency
+DialmasterOrg/Youtarr,102253950829,Security Audit,Audit root runtime dependencies,logs/102253950829.txt.gz,code,,dependency
+WebKit/Speedometer,100195217772,Build,Build Workloads,logs/100195217772.txt.gz,code,,dependency
+DialmasterOrg/Youtarr,105998173348,Documentation Site,Check documentation source,logs/105998173348.txt.gz,code,,code:build
+DialmasterOrg/Youtarr,105993986264,Documentation Site,Check documentation source,logs/105993986264.txt.gz,code,,code:build
+christofmuc/KnobKraft-orm,104185621864,build-ubuntu-22,CMake build,logs/104185621864.txt.gz,code,,code:build
+bensheldon/good_job,102100159566,Test - async_compatibility - Ruby 3.2 - PG 18 - Async minimum,Run Unit tests,logs/102100159566.txt.gz,code,,code:test
+facebook/time,105599077759,test,Run coverage,logs/105599077759.txt.gz,code,,code:test
+bensheldon/good_job,106505889942,Test - rails_7.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889942.txt.gz,code,,code:test
+bensheldon/good_job,106505889771,Test - rails_6.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889771.txt.gz,code,,code:test
 bensheldon/good_job,106505889719,Test - rails_8.0 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889719.txt.gz,code,,
 facebook/time,99655874150,test,Run go build -v ./...,logs/99655874150.txt.gz,code,,
 christofmuc/KnobKraft-orm,103189535478,build-windows,Run patch text doctest,logs/103189535478.txt.gz,code,,
