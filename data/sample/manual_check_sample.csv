@@ -1,24 +1,24 @@
 repository,job_id,job_name,failed_steps,log_file,tool_label,label_suha,label_ekemini
-LavaMoat/LavaMoat,100190684486,Test macOS compatibility,Build & Test,logs/100190684486.txt.gz,code,code:test,
-apache/brpc,103525020514,compile-with-make (gcc-all-options),Run ./.github/actions/install-all-dependencies,logs/103525020514.txt.gz,dependency,,
-home-assistant/android,99834841550,Screenshot Tests,,logs/99834841550.txt.gz,infrastructure,,
-LavaMoat/LavaMoat,101209410780,lint,Use Node.js from .nvmrc,logs/101209410780.txt.gz,unknown,,
-LavaMoat/LavaMoat,102712776201,test (^22.22.0),Build & Test,logs/102712776201.txt.gz,code,,
-IntersectMBO/cardano-node,106171796926,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/106171796926.txt.gz,dependency,,
-home-assistant/android,99166755015,Screenshot Tests,,logs/99166755015.txt.gz,infrastructure,,
-vapor/vapor,104183628971,submit-dependencies / dependency-graph,Submit dependency graph,logs/104183628971.txt.gz,unknown,,
-beancount/beancount,102142405485,lint,Run make lint,logs/102142405485.txt.gz,code,,
-IntersectMBO/cardano-node,100246313667,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/100246313667.txt.gz,dependency,,
-LavaMoat/LavaMoat,105216171842,zizmor,Run zizmor,logs/105216171842.txt.gz,infrastructure,,
-vapor/vapor,99549850300,submit-dependencies / dependency-graph,Submit dependency graph,logs/99549850300.txt.gz,unknown,,
-LavaMoat/LavaMoat,100872289701,commitlint,Run ./.github/actions/prepare,logs/100872289701.txt.gz,code,,
-bensheldon/good_job,102100159731,Test - rails_7.1 - Ruby 3.0 - PG 18 - Async default,Set up Ruby and bundle install,logs/102100159731.txt.gz,dependency,,
-christofmuc/KnobKraft-orm,101084490934,deploy,Set up job,logs/101084490934.txt.gz,infrastructure,,
-LavaMoat/LavaMoat,100872520617,Test macOS compatibility,Use Node.js,logs/100872520617.txt.gz,unknown,,
-LavaMoat/LavaMoat,108063268923,test (^22.22.0),Build & Test,logs/108063268923.txt.gz,code,,
-IntersectMBO/cardano-node,103323403860,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/103323403860.txt.gz,dependency,,
-earthians/marley,105596087714,build,Validate Docs,logs/105596087714.txt.gz,unknown,,
-LavaMoat/LavaMoat,105632630311,Test macOS compatibility,Build & Test,logs/105632630311.txt.gz,code,,
+LavaMoat/LavaMoat,100190684486,Test macOS compatibility,Build & Test,logs/100190684486.txt.gz,code,code:test,unclear
+apache/brpc,103525020514,compile-with-make (gcc-all-options),Run ./.github/actions/install-all-dependencies,logs/103525020514.txt.gz,dependency,,infrastructure
+home-assistant/android,99834841550,Screenshot Tests,,logs/99834841550.txt.gz,infrastructure,,infrastructure
+LavaMoat/LavaMoat,101209410780,lint,Use Node.js from .nvmrc,logs/101209410780.txt.gz,unknown,,dependency
+LavaMoat/LavaMoat,102712776201,test (^22.22.0),Build & Test,logs/102712776201.txt.gz,code,,code:test
+IntersectMBO/cardano-node,106171796926,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/106171796926.txt.gz,dependency,,dependency
+home-assistant/android,99166755015,Screenshot Tests,,logs/99166755015.txt.gz,infrastructure,,infrastructure
+vapor/vapor,104183628971,submit-dependencies / dependency-graph,Submit dependency graph,logs/104183628971.txt.gz,unknown,,infrastructure
+beancount/beancount,102142405485,lint,Run make lint,logs/102142405485.txt.gz,code,,code:build
+IntersectMBO/cardano-node,100246313667,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/100246313667.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,105216171842,zizmor,Run zizmor,logs/105216171842.txt.gz,infrastructure,,infrastructure
+vapor/vapor,99549850300,submit-dependencies / dependency-graph,Submit dependency graph,logs/99549850300.txt.gz,unknown,,infrastructure
+LavaMoat/LavaMoat,100872289701,commitlint,Run ./.github/actions/prepare,logs/100872289701.txt.gz,code,,infrastructure
+bensheldon/good_job,102100159731,Test - rails_7.1 - Ruby 3.0 - PG 18 - Async default,Set up Ruby and bundle install,logs/102100159731.txt.gz,dependency,,dependency
+christofmuc/KnobKraft-orm,101084490934,deploy,Set up job,logs/101084490934.txt.gz,infrastructure,,dependency
+LavaMoat/LavaMoat,100872520617,Test macOS compatibility,Use Node.js,logs/100872520617.txt.gz,unknown,,dependency
+LavaMoat/LavaMoat,108063268923,test (^22.22.0),Build & Test,logs/108063268923.txt.gz,code,,code:test
+IntersectMBO/cardano-node,103323403860,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/103323403860.txt.gz,dependency,,dependency
+earthians/marley,105596087714,build,Validate Docs,logs/105596087714.txt.gz,unknown,,code:lint
+LavaMoat/LavaMoat,105632630311,Test macOS compatibility,Build & Test,logs/105632630311.txt.gz,code,,code:test
 IntersectMBO/cardano-node,99781124134,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/99781124134.txt.gz,dependency,,
 LavaMoat/LavaMoat,101220498987,test (^22.22.0),Use Node.js ^22.22.0,logs/101220498987.txt.gz,unknown,,
 IntersectMBO/cardano-node,104173305260,build-complete,Check if any previous job failed,logs/104173305260.txt.gz,code,,
