@@ -167,31 +167,31 @@ bensheldon/good_job,102100159566,Test - async_compatibility - Ruby 3.2 - PG 18 -
 facebook/time,105599077759,test,Run coverage,logs/105599077759.txt.gz,code,,code:test
 bensheldon/good_job,106505889942,Test - rails_7.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889942.txt.gz,code,,code:test
 bensheldon/good_job,106505889771,Test - rails_6.1 - Ruby 3.0 - PG 18,Run Generators tests,logs/106505889771.txt.gz,code,,code:test
-bensheldon/good_job,106505889719,Test - rails_8.0 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889719.txt.gz,code,,
-facebook/time,99655874150,test,Run go build -v ./...,logs/99655874150.txt.gz,code,,
-christofmuc/KnobKraft-orm,103189535478,build-windows,Run patch text doctest,logs/103189535478.txt.gz,code,,
-facebook/time,103339748422,test,Run coverage,logs/103339748422.txt.gz,code,,
-beancount/beancount,102145244130,rust-lints,Cargo clippy,logs/102145244130.txt.gz,code,,
-bensheldon/good_job,106350314790,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Unit tests,logs/106350314790.txt.gz,code,,
-WebKit/Speedometer,100195218957,Linters,Check if anything changed,logs/100195218957.txt.gz,code,,
-facebook/time,99655873348,lint,Run golangci/golangci-lint-action@v9,logs/99655873348.txt.gz,code,,
-beancount/beancount,102138704620,lint,Run make lint,logs/102138704620.txt.gz,code,,
-facebook/time,102842727755,lint,Run go get -v -u github.com/u-root/u-root/tools/checklicenses,logs/102842727755.txt.gz,code,,
-earthians/marley,100122294595,linters,Run Semgrep rules,logs/100122294595.txt.gz,code,,
-earthians/marley,100124668659,linters,Run Semgrep rules,logs/100124668659.txt.gz,code,,
-christofmuc/KnobKraft-orm,100853327892,build-ubuntu-24,CMake build,logs/100853327892.txt.gz,code,,
-christofmuc/KnobKraft-orm,103307223405,build-windows,Run patch text doctest,logs/103307223405.txt.gz,code,,
-WebKit/Speedometer,100196092500,Build,Build Workloads,logs/100196092500.txt.gz,code,,
-facebook/time,105620041394,test,Run coverage,logs/105620041394.txt.gz,code,,
-earthians/marley,104324538256,linters,Run Semgrep rules,logs/104324538256.txt.gz,code,,
-earthians/marley,102117530824,linters,Run Semgrep rules,logs/102117530824.txt.gz,code,,
-facebook/time,99612717557,test,Run go build -v ./...,logs/99612717557.txt.gz,code,,
-christofmuc/KnobKraft-orm,103189963263,build-windows,Run patch text doctest,logs/103189963263.txt.gz,code,,
-christofmuc/KnobKraft-orm,101083035689,build-macos,Build the MacOS DMG,logs/101083035689.txt.gz,code,,
-beancount/beancount,102138704276,rust-lints,Cargo fmt,logs/102138704276.txt.gz,code,,
-beancount/beancount,102137979244,lint,Run make lint,logs/102137979244.txt.gz,code,,
-beancount/beancount,102145244554,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102145244554.txt.gz,code,,
-christofmuc/KnobKraft-orm,101879038329,build-macos,Build the MacOS DMG,logs/101879038329.txt.gz,code,,
-beancount/beancount,102141263231,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102141263231.txt.gz,code,,
-beancount/beancount,102137978964,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102137978964.txt.gz,code,,
-christofmuc/KnobKraft-orm,100853328115,build-macos,Build the MacOS DMG,logs/100853328115.txt.gz,code,,
+bensheldon/good_job,106505889719,Test - rails_8.0 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889719.txt.gz,code,,code:test
+facebook/time,99655874150,test,Run go build -v ./...,logs/99655874150.txt.gz,code,,code:build
+christofmuc/KnobKraft-orm,103189535478,build-windows,Run patch text doctest,logs/103189535478.txt.gz,code,,unclear
+facebook/time,103339748422,test,Run coverage,logs/103339748422.txt.gz,code,,code:test
+beancount/beancount,102145244130,rust-lints,Cargo clippy,logs/102145244130.txt.gz,code,,code:test
+bensheldon/good_job,106350314790,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Unit tests,logs/106350314790.txt.gz,code,,code:test
+WebKit/Speedometer,100195218957,Linters,Check if anything changed,logs/100195218957.txt.gz,code,,code:lint
+facebook/time,99655873348,lint,Run golangci/golangci-lint-action@v9,logs/99655873348.txt.gz,code,,code:build
+beancount/beancount,102138704620,lint,Run make lint,logs/102138704620.txt.gz,code,,code:build
+facebook/time,102842727755,lint,Run go get -v -u github.com/u-root/u-root/tools/checklicenses,logs/102842727755.txt.gz,code,,code:lint
+earthians/marley,100122294595,linters,Run Semgrep rules,logs/100122294595.txt.gz,code,,code:lint
+earthians/marley,100124668659,linters,Run Semgrep rules,logs/100124668659.txt.gz,code,,code:lint
+christofmuc/KnobKraft-orm,100853327892,build-ubuntu-24,CMake build,logs/100853327892.txt.gz,code,,code:build
+christofmuc/KnobKraft-orm,103307223405,build-windows,Run patch text doctest,logs/103307223405.txt.gz,code,,unclear
+WebKit/Speedometer,100196092500,Build,Build Workloads,logs/100196092500.txt.gz,code,,dependency
+facebook/time,105620041394,test,Run coverage,logs/105620041394.txt.gz,code,,code:test
+earthians/marley,104324538256,linters,Run Semgrep rules,logs/104324538256.txt.gz,code,,code:lint
+earthians/marley,102117530824,linters,Run Semgrep rules,logs/102117530824.txt.gz,code,,code:lint
+facebook/time,99612717557,test,Run go build -v ./...,logs/99612717557.txt.gz,code,,code:build
+christofmuc/KnobKraft-orm,103189963263,build-windows,Run patch text doctest,logs/103189963263.txt.gz,code,,unclear
+christofmuc/KnobKraft-orm,101083035689,build-macos,Build the MacOS DMG,logs/101083035689.txt.gz,code,,infrastructure
+beancount/beancount,102138704276,rust-lints,Cargo fmt,logs/102138704276.txt.gz,code,,code:lint
+beancount/beancount,102137979244,lint,Run make lint,logs/102137979244.txt.gz,code,,code:build
+beancount/beancount,102145244554,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102145244554.txt.gz,code,,code:lint
+christofmuc/KnobKraft-orm,101879038329,build-macos,Build the MacOS DMG,logs/101879038329.txt.gz,code,,code:lint
+beancount/beancount,102141263231,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102141263231.txt.gz,code,,code:lint
+beancount/beancount,102137978964,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102137978964.txt.gz,code,,infrastructure
+christofmuc/KnobKraft-orm,100853328115,build-macos,Build the MacOS DMG,logs/100853328115.txt.gz,code,,code:build
