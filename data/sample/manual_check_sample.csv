@@ -19,36 +19,36 @@ LavaMoat/LavaMoat,108063268923,test (^22.22.0),Build & Test,logs/108063268923.tx
 IntersectMBO/cardano-node,103323403860,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/103323403860.txt.gz,dependency,,dependency
 earthians/marley,105596087714,build,Validate Docs,logs/105596087714.txt.gz,unknown,,code:lint
 LavaMoat/LavaMoat,105632630311,Test macOS compatibility,Build & Test,logs/105632630311.txt.gz,code,,code:test
-IntersectMBO/cardano-node,99781124134,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/99781124134.txt.gz,dependency,,
-LavaMoat/LavaMoat,101220498987,test (^22.22.0),Use Node.js ^22.22.0,logs/101220498987.txt.gz,unknown,,
-IntersectMBO/cardano-node,104173305260,build-complete,Check if any previous job failed,logs/104173305260.txt.gz,code,,
-IntersectMBO/cardano-node,99781124208,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/99781124208.txt.gz,dependency,,
-LavaMoat/LavaMoat,102828004575,lint,Use Node.js from .nvmrc,logs/102828004575.txt.gz,unknown,,
-IntersectMBO/cardano-node,99484004817,build-complete,Check if any previous job failed,logs/99484004817.txt.gz,code,,
-IntersectMBO/cardano-node,106148946392,"build (9.6, 3.16, macos-latest, bash)",Cache and install Cabal dependencies,logs/106148946392.txt.gz,dependency,,
-LavaMoat/LavaMoat,107122034893,test (^22.22.0),Use Node.js ^22.22.0,logs/107122034893.txt.gz,unknown,,
-apache/brpc,106255756921,clang-unittest-bazel-with-babylon-and-new-pb,Run bazel test --test_output=errors \,logs/106255756921.txt.gz,code,,
-IntersectMBO/cardano-node,105606532866,"build (9.6, 3.16, ubuntu-latest, bash)",Install system dependencies,logs/105606532866.txt.gz,dependency,,
-LavaMoat/LavaMoat,101220321102,test (^24.15.0),Use Node.js ^24.15.0,logs/101220321102.txt.gz,unknown,,
-LavaMoat/LavaMoat,102712676945,Test macOS compatibility,Build & Test,logs/102712676945.txt.gz,code,,
-IntersectMBO/cardano-node,99781124357,"build (9.12, 3.16, windows-latest, C:/msys64/usr/bin/bash.exe -e {0})",Cache and install Cabal dependencies,logs/99781124357.txt.gz,dependency,,
-LavaMoat/LavaMoat,101199883275,test (^22.22.0),Use Node.js ^22.22.0,logs/101199883275.txt.gz,unknown,,
-DialmasterOrg/Youtarr,101326466597,Security Audit,Audit root runtime dependencies,logs/101326466597.txt.gz,code,,
-IntersectMBO/cardano-node,104172777083,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/104172777083.txt.gz,dependency,,
-LavaMoat/LavaMoat,108062925575,lint,Use Node.js from .nvmrc,logs/108062925575.txt.gz,unknown,,
-LavaMoat/LavaMoat,105654441369,test (^22.22.0),Build & Test,logs/105654441369.txt.gz,code,,
-IntersectMBO/cardano-node,100246314038,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/100246314038.txt.gz,dependency,,
-vapor/vapor,102144358575,submit-dependencies / dependency-graph,Submit dependency graph,logs/102144358575.txt.gz,unknown,,
-vapor/vapor,102294950988,unit-tests,Run tests,logs/102294950988.txt.gz,code,,
-IntersectMBO/cardano-node,100686873908,build,Refresh cardano-node mainnet configuration,logs/100686873908.txt.gz,dependency,,
-LavaMoat/LavaMoat,102724277599,Test macOS compatibility,Use Node.js,logs/102724277599.txt.gz,unknown,,
-home-assistant/android,99492919089,lockfiles,Check for missing lockfiles update,logs/99492919089.txt.gz,code,,
-IntersectMBO/cardano-node,104173198212,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/104173198212.txt.gz,dependency,,
-LavaMoat/LavaMoat,102818688655,Test macOS compatibility,Use Node.js,logs/102818688655.txt.gz,unknown,,
-apache/brpc,105552423882,clang-unittest-with-bazel,Run # Keep test targets parallel; streamed output forces local serial execution.,logs/105552423882.txt.gz,code,,
-IntersectMBO/cardano-node,100246314149,"build (9.6, 3.16, macos-latest, bash)",Cache and install Cabal dependencies,logs/100246314149.txt.gz,dependency,,
-LavaMoat/LavaMoat,102723934627,test (^22.22.0),Use Node.js ^22.22.0,logs/102723934627.txt.gz,unknown,,
-IntersectMBO/cardano-node,102712577398,"build (9.12, 3.16, ubuntu-latest, bash)",Run tests,logs/102712577398.txt.gz,code,,
+IntersectMBO/cardano-node,99781124134,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/99781124134.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,101220498987,test (^22.22.0),Use Node.js ^22.22.0,logs/101220498987.txt.gz,unknown,,dependency
+IntersectMBO/cardano-node,104173305260,build-complete,Check if any previous job failed,logs/104173305260.txt.gz,code,,unclear
+IntersectMBO/cardano-node,99781124208,"build (9.6, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/99781124208.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,102828004575,lint,Use Node.js from .nvmrc,logs/102828004575.txt.gz,unknown,,dependency
+IntersectMBO/cardano-node,99484004817,build-complete,Check if any previous job failed,logs/99484004817.txt.gz,code,,unclear
+IntersectMBO/cardano-node,106148946392,"build (9.6, 3.16, macos-latest, bash)",Cache and install Cabal dependencies,logs/106148946392.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,107122034893,test (^22.22.0),Use Node.js ^22.22.0,logs/107122034893.txt.gz,unknown,,dependency
+apache/brpc,106255756921,clang-unittest-bazel-with-babylon-and-new-pb,Run bazel test --test_output=errors \,logs/106255756921.txt.gz,code,,code:build
+IntersectMBO/cardano-node,105606532866,"build (9.6, 3.16, ubuntu-latest, bash)",Install system dependencies,logs/105606532866.txt.gz,dependency,,infrastructure
+LavaMoat/LavaMoat,101220321102,test (^24.15.0),Use Node.js ^24.15.0,logs/101220321102.txt.gz,unknown,,dependency
+LavaMoat/LavaMoat,102712676945,Test macOS compatibility,Build & Test,logs/102712676945.txt.gz,code,,code:test
+IntersectMBO/cardano-node,99781124357,"build (9.12, 3.16, windows-latest, C:/msys64/usr/bin/bash.exe -e {0})",Cache and install Cabal dependencies,logs/99781124357.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,101199883275,test (^22.22.0),Use Node.js ^22.22.0,logs/101199883275.txt.gz,unknown,,dependency
+DialmasterOrg/Youtarr,101326466597,Security Audit,Audit root runtime dependencies,logs/101326466597.txt.gz,code,,dependency
+IntersectMBO/cardano-node,104172777083,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/104172777083.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,108062925575,lint,Use Node.js from .nvmrc,logs/108062925575.txt.gz,unknown,,dependency
+LavaMoat/LavaMoat,105654441369,test (^22.22.0),Build & Test,logs/105654441369.txt.gz,code,,code:test
+IntersectMBO/cardano-node,100246314038,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/100246314038.txt.gz,dependency,,dependency
+vapor/vapor,102144358575,submit-dependencies / dependency-graph,Submit dependency graph,logs/102144358575.txt.gz,unknown,,infrastructure
+vapor/vapor,102294950988,unit-tests,Run tests,logs/102294950988.txt.gz,code,,code:test
+IntersectMBO/cardano-node,100686873908,build,Refresh cardano-node mainnet configuration,logs/100686873908.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,102724277599,Test macOS compatibility,Use Node.js,logs/102724277599.txt.gz,unknown,,dependency
+home-assistant/android,99492919089,lockfiles,Check for missing lockfiles update,logs/99492919089.txt.gz,code,,dependency
+IntersectMBO/cardano-node,104173198212,"build (9.14, 3.16, ubuntu-latest, bash)",Cache and install Cabal dependencies,logs/104173198212.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,102818688655,Test macOS compatibility,Use Node.js,logs/102818688655.txt.gz,unknown,,dependency
+apache/brpc,105552423882,clang-unittest-with-bazel,Run # Keep test targets parallel; streamed output forces local serial execution.,logs/105552423882.txt.gz,code,,code:test
+IntersectMBO/cardano-node,100246314149,"build (9.6, 3.16, macos-latest, bash)",Cache and install Cabal dependencies,logs/100246314149.txt.gz,dependency,,dependency
+LavaMoat/LavaMoat,102723934627,test (^22.22.0),Use Node.js ^22.22.0,logs/102723934627.txt.gz,unknown,,dependency
+IntersectMBO/cardano-node,102712577398,"build (9.12, 3.16, ubuntu-latest, bash)",Run tests,logs/102712577398.txt.gz,code,,code:test
 IntersectMBO/cardano-node,101169671950,"build (9.6, 3.16, macos-latest, bash)",Cache and install Cabal dependencies,logs/101169671950.txt.gz,dependency,,
 vapor/vapor,103434452022,submit-dependencies / dependency-graph,Submit dependency graph,logs/103434452022.txt.gz,unknown,,
 earthians/marley,104773155369,linters,Run Semgrep rules,logs/104773155369.txt.gz,code,,
