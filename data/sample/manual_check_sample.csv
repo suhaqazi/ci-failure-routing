@@ -112,7 +112,7 @@ home-assistant/android,101668187118,detekt,Validate Detekt,logs/101668187118.txt
 home-assistant/android,100868324228,lockfiles,Check for missing lockfiles update,logs/100868324228.txt.gz,code,,dependency
 DialmasterOrg/Youtarr,106071673136,All Checks,Check all results,logs/106071673136.txt.gz,code,,dependency
 bensheldon/good_job,106351087661,Test - rails_7.0 - Ruby 4.0 - PG 18,Run Unit tests,logs/106351087661.txt.gz,code,,code:test
-DialmasterOrg/Youtarr,102488652786,All Checks,Check all results,logs/102488652786.txt.gz,code,,code:test
+DialmasterOrg/Youtarr,102488652786,All Checks,Check all results,logs/102488652786.txt.gz,code,,unclear
 DialmasterOrg/Youtarr,102485420934,Documentation Site,Check documentation source,logs/102485420934.txt.gz,code,,unclear
 DialmasterOrg/Youtarr,103608108793,Security Audit,Audit root runtime dependencies,logs/103608108793.txt.gz,code,,code:test
 bensheldon/good_job,106505889732,Test - rails_8.0 - Ruby 3.2 - PG 18,Run Generators tests,logs/106505889732.txt.gz,code,,dependency
@@ -137,10 +137,10 @@ WebKit/Speedometer,100197996656,Linters,Check if anything changed,logs/100197996
 earthians/marley,106324403270,Check Commit Titles,Check commit titles,logs/106324403270.txt.gz,code,,code:lint
 WebKit/Speedometer,100197996388,Build,Build Workloads,logs/100197996388.txt.gz,code,,code:lint
 apache/brpc,101698765227,clang-unittest,run tests,logs/101698765227.txt.gz,code,,dependency
-facebook/time,102579655098,test,Run coverage,logs/102579655098.txt.gz,code,,dependency
+facebook/time,102579655098,test,Run coverage,logs/102579655098.txt.gz,code,,code:test
 apache/brpc,101792164422,clang-unittest-with-bazel,Run # Keep test targets parallel; streamed output forces local serial execution.,logs/101792164422.txt.gz,code,,code:test
-DialmasterOrg/Youtarr,101245905207,Security Audit,Audit root runtime dependencies,logs/101245905207.txt.gz,code,,code:test
-bensheldon/good_job,106505889764,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889764.txt.gz,code,,dependency
+DialmasterOrg/Youtarr,101245905207,Security Audit,Audit root runtime dependencies,logs/101245905207.txt.gz,code,,dependency
+bensheldon/good_job,106505889764,Test - rails_6.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889764.txt.gz,code,,code:test
 home-assistant/android,103568442482,Screenshot Tests,Validate Screenshot Previews - app,logs/103568442482.txt.gz,code,,code:test
 home-assistant/android,99834841443,Build Emulator.wtf APKs,Build x86 APKs,logs/99834841443.txt.gz,code,,infrastructure
 DialmasterOrg/Youtarr,101326948587,All Checks,Check all results,logs/101326948587.txt.gz,code,,unclear
@@ -157,7 +157,7 @@ earthians/marley,105596087387,linters,Run Semgrep rules,logs/105596087387.txt.gz
 bensheldon/good_job,102100159713,Test - rails_7.1 - Ruby 3.2 - PG 18 - Async default,Run Unit tests,logs/102100159713.txt.gz,code,,code:test
 bensheldon/good_job,106505889612,Test - rails_7.1 - Ruby 4.0 - PG 18,Run Generators tests,logs/106505889612.txt.gz,code,,code:test
 DialmasterOrg/Youtarr,105995383804,Documentation Site,Check documentation source,logs/105995383804.txt.gz,code,,code:build
-bensheldon/good_job,106515803124,Test - rails_7.2 - Ruby jruby-10.0 - PG 18,Run Unit tests,logs/106515803124.txt.gz,code,,dependency
+bensheldon/good_job,106515803124,Test - rails_7.2 - Ruby jruby-10.0 - PG 18,Run Unit tests,logs/106515803124.txt.gz,code,,code:test
 DialmasterOrg/Youtarr,102253950829,Security Audit,Audit root runtime dependencies,logs/102253950829.txt.gz,code,,dependency
 WebKit/Speedometer,100195217772,Build,Build Workloads,logs/100195217772.txt.gz,code,,dependency
 DialmasterOrg/Youtarr,105998173348,Documentation Site,Check documentation source,logs/105998173348.txt.gz,code,,code:build
@@ -191,7 +191,7 @@ christofmuc/KnobKraft-orm,101083035689,build-macos,Build the MacOS DMG,logs/1010
 beancount/beancount,102138704276,rust-lints,Cargo fmt,logs/102138704276.txt.gz,code,,code:lint
 beancount/beancount,102137979244,lint,Run make lint,logs/102137979244.txt.gz,code,,code:build
 beancount/beancount,102145244554,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102145244554.txt.gz,code,,code:lint
-christofmuc/KnobKraft-orm,101879038329,build-macos,Build the MacOS DMG,logs/101879038329.txt.gz,code,,code:lint
+christofmuc/KnobKraft-orm,101879038329,build-macos,Build the MacOS DMG,logs/101879038329.txt.gz,code,,infrastructure
 beancount/beancount,102141263231,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102141263231.txt.gz,code,,code:lint
 beancount/beancount,102137978964,pre-commit,Run pre-commit run --all-files --show-diff-on-failure --color=always,logs/102137978964.txt.gz,code,,infrastructure
 christofmuc/KnobKraft-orm,100853328115,build-macos,Build the MacOS DMG,logs/100853328115.txt.gz,code,,code:build
