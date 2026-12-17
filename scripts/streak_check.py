@@ -36,6 +36,7 @@ ap.add_argument("data", help="folder with sample_k50/ and commits/")
 ap.add_argument("--who", choices=["suha", "ekemini"])
 ap.add_argument("--compare", action="store_true")
 ap.add_argument("--n", type=int, default=10, help="streaks per event type (default 10)")
+ap.add_argument("--export", action="store_true", help="save a small copy of the data for just these streaks (to send to a teammate)")
 A = ap.parse_args()
 
 OUT = os.path.join("data", "streak_check")
@@ -92,7 +93,7 @@ if A.compare:
                   f"Ekemini culprit={e[k]['culprit']} fixer={e[k]['fixer']}")
     sys.exit()
 
-if not A.who:
+if not A.who and not A.export:
     sys.exit("Say who you are: --who suha  or  --who ekemini  (or use --compare)")
 
 # ---------------- load data ----------------
@@ -114,13 +115,47 @@ for (repo, fix), g in streaks:
     ev = g["event"].iloc[0]
     if ev in keys:
         keys[ev].append((repo, fix))
-rng = random.Random(7)
-sample = []
-for ev in ("push", "pull_request"):
-    ks = sorted(keys[ev])
-    sample += [(ev, k) for k in rng.sample(ks, min(A.n, len(ks)))]
+fixed_list = os.path.join(A.data, "streaks.csv")
+if os.path.exists(fixed_list):          # a small exported copy: use its exact list
+    lst = pd.read_csv(fixed_list, dtype=str)
+    sample = [(r.event, tuple(r.streak.rsplit("#", 1))) for r in lst.itertuples()]
+else:
+    rng = random.Random(7)
+    sample = []
+    for ev in ("push", "pull_request"):
+        ks = sorted(keys[ev])
+        sample += [(ev, k) for k in rng.sample(ks, min(A.n, len(ks)))]
 pd.DataFrame([{"streak": f"{r}#{f}", "event": ev} for ev, (r, f) in sample]).to_csv(
     os.path.join(OUT, "streaks.csv"), index=False)
+
+if A.export:
+    import shutil
+    ex = os.path.join(OUT, "export")
+    os.makedirs(os.path.join(ex, "sample_k50", "logs"), exist_ok=True)
+    os.makedirs(os.path.join(ex, "commits"), exist_ok=True)
+    pairs = {(r, f) for _, (r, f) in sample}
+    sr = runs[[(a, b) in pairs for a, b in zip(runs.repository, runs.fix_run_id)]]
+    sr.to_csv(os.path.join(ex, "sample_k50", "runs.csv"), index=False)
+    sj = jobs[jobs.run_id.isin(sr.run_id)]
+    sj.to_csv(os.path.join(ex, "sample_k50", "jobs.csv"), index=False)
+    shas = set(sr.head_sha) | set(sr.fix_sha)
+    c_all = read("commits", "commits.csv")
+    c_all[c_all.sha.isin(shas)].to_csv(os.path.join(ex, "commits", "commits.csv"), index=False)
+    fixes = set(zip(sr.repository, sr.fix_sha))
+    keep = lambda d: d[[(a, b) in fixes for a, b in zip(d.repository, d.fixing_sha)]]
+    keep(frc).to_csv(os.path.join(ex, "commits", "fix_range_commits.csv"), index=False)
+    keep(frf).to_csv(os.path.join(ex, "commits", "fix_range_files.csv"), index=False)
+    for path in sj.log:
+        for base in (os.path.join(A.data, "sample_k50"), A.data):
+            src = os.path.join(base, path)
+            if path and os.path.exists(src):
+                shutil.copy(src, os.path.join(ex, "sample_k50", path))
+                break
+    pd.DataFrame([{"streak": f"{r}#{f}", "event": ev} for ev, (r, f) in sample]).to_csv(
+        os.path.join(ex, "streaks.csv"), index=False)
+    z = shutil.make_archive(os.path.join(OUT, "streak_data"), "zip", ex)
+    print(f"Saved {z} ({os.path.getsize(z)//1024} KB). Send this zip to your teammate.")
+    sys.exit()
 
 done = load_answers(A.who)
 outfile = os.path.join(OUT, f"answers_{A.who}.csv")
