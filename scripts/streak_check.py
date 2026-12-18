@@ -59,7 +59,8 @@ if A.compare:
     both = sorted(set(s) & set(e))
     if not both:
         sys.exit("No streak answered by both of you yet.")
-    norm = lambda x: ",".join(sorted(t.strip().upper() for t in x.split(",") if t.strip()))
+    # a blank answer means the rater could not decide, so it counts the same as "?"
+    norm = lambda x: ",".join(sorted(t.strip().upper() for t in x.split(",") if t.strip())) or "?"
     agree_fix = [k for k in both if norm(s[k]["fixer"]) == norm(e[k]["fixer"])]
     agree_cul = [k for k in both if norm(s[k]["culprit"]) == norm(e[k]["culprit"])]
     print(f"Streaks answered by both: {len(both)}")
@@ -81,11 +82,14 @@ if A.compare:
         right = [k for k in known if norm(s[k][what]) == norm(s[k][old])]
         if known:
             print(f"  old method named the right {what}: {len(right)} of {len(known)} ({len(right)/len(known):.0%})")
-    for ev in ("push", "pull_request"):
-        ks = [k for k in agree_fix if s[k]["event"] == ev and norm(s[k]["fixer"]) not in ("", "?")]
-        r = [k for k in ks if norm(s[k]["fixer"]) == norm(s[k]["old_fixer"])]
-        if ks:
-            print(f"    {ev}: old fixer right in {len(r)} of {len(ks)}")
+    print("\nSplit by push and PR (streaks where you agree):")
+    for what, agreed, old in (("fixer", agree_fix, "old_fixer"), ("culprit", agree_cul, "old_culprit")):
+        for ev in ("push", "pull_request"):
+            ks = [k for k in agreed if s[k]["event"] == ev]
+            right = sum(norm(s[k][what]) == norm(s[k][old]) for k in ks)
+            unsure = sum(norm(s[k][what]) == "?" for k in ks)
+            print(f"  {what:<8}{ev:<13}: {len(ks)} agreed -> old method right {right}, "
+                  f"named a different person {len(ks) - right - unsure}, we could not tell {unsure}")
     print("\nStreaks to discuss (you disagree on the fixer or culprit):")
     for k in both:
         if k not in agree_fix or k not in agree_cul:
