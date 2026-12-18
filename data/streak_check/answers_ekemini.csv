@@ -1,0 +1,21 @@
+streak,event,old_culprit,old_fixer,culprit,fixer,confidence,note
+harvester/harvester#35038348013,push,A,A,?,?,clear,"docker.io registry error = environmental; commits between (grpc update, release) don't fix it"
+apache/grails-core#35754702929,push,A,B,",",A,ambiguous,c
+lxc/incus#35329140225,push,A,B,B,A,ambiguous,run 1 snapcraft network error
+IfcOpenShell/IfcOpenShell#35302582755,push,A,E,A,?,ambiguous,"same ""tests failed"" error in every red run"
+NVIDIA/cccl#33531652622,push,A,B,?,?,ambiguous,no code error in log
+rosenpass/rosenpass#35324185294,push,A,A,?,?,ambiguous,no code error shown
+PaperMC/Paper#34970804421,push,A,B,A,B,ambiguous,"invalid git remote ""old"" (build config)"
+kovidgoyal/calibre#34192718425,push,A,A,,?,clear,Transifex upload timed out after 1800s
+supabase/cli#34492366135,push,A,C,A,C,ambiguous,live e2e test failed same way in both runs
+Lumieducation/H5P-Nodejs-library#34292993807,push,A,A,?,?,clear,Coveralls binary download failed (environmental)
+meilisearch/meilisearch#34364480948,pull_request,A,A,A,A,clear,
+audacity/audacity#33484741352,pull_request,A,B,A,,ambiguous,QML code-style check failed
+DIGI-UW/OpenELIS-Global-2#33677365541,pull_request,A,A,A,A,clear,Maven build/test failed on A's PR
+MisterTea/EternalTerminal#35653787084,pull_request,A,A,A,A,clear,compile failed on A's PR
+itbench-hub/ITBench#34891260802,pull_request,A,A,A,A,clear,run 1 check-resources
+home-assistant/iOS#33920670125,pull_request,A,A,A,A,clear,snapshot tests failed on A's PR
+Homebrew/homebrew-cask#36104843863,pull_request,A,A,A,A,clear,uninstall left launch jobs behind in A's new cask
+bytebase/bytebase#35269965605,pull_request,A,A,A,A,clear,golangci-lint errors in A's audit test files
+NVIDIA/NeMo-Retriever#35656366505,pull_request,A,A,A,A,clear,dependency conflict (torch versions) are caused by A's version update PR
+nhost/nhost#35111315426,pull_request,A,A,A,A,ambiguous,final status check only summarises failed jobs
